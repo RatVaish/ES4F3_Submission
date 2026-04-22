@@ -1,0 +1,33 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.zip
+*.tmp
+.Xil/
+.cache/
+.metadata/
+
+# Build outputs
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+
+# Bitstreams (optional - some people commit these)
+*.bit
+*.bin
+*.mcs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep these (remove the ! if you don't want them)
+!*.xpr
+!*.tcl
+!*.xdc
+!*.v
+!*.vhd
+!*.sv
