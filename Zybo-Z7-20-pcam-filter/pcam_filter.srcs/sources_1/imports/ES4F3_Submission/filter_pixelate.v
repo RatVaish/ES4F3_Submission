@@ -8,7 +8,6 @@
 //
 // Only uses center pixel (i_p11) and position information.
 //////////////////////////////////////////////////////////////////////////////////
-
 module filter_pixelate #(
     parameter DATA_WIDTH = 24,
     parameter BLOCK_SIZE = 8        // Size of pixelation blocks (8x8 default)
@@ -61,20 +60,6 @@ always @(posedge clk) begin
         // Output the sampled pixel for entire block duration
         o_pixel <= block_sample;
         
-        // Update block position counters
-        // Use modulo to reset at block boundaries
-        block_h_count <= i_h_pos % BLOCK_SIZE;
-        block_v_count <= i_v_pos % BLOCK_SIZE;
-    end
-end
-
-// Alternative implementation without modulo (saves resources):
-/*
-always @(posedge clk) begin
-    if (!n_rst) begin
-        block_h_count <= 0;
-        block_v_count <= 0;
-    end else begin
         // Increment horizontal counter
         if (block_h_count < BLOCK_SIZE - 1) begin
             block_h_count <= block_h_count + 1;
@@ -90,6 +75,5 @@ always @(posedge clk) begin
         end
     end
 end
-*/
 
 endmodule

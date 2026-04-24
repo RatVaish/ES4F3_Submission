@@ -2,10 +2,10 @@
 -- Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
--- Date        : Wed Apr 22 04:47:07 2026
+-- Date        : Wed Apr 22 04:47:05 2026
 -- Host        : LAPTOP-AMKTF75G running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode synth_stub
---               c:/Users/ratul/ES4F3_Submission/Zybo-Z7-20-pcam-filter/pcam_filter.gen/sources_1/bd/system/ip/system_auto_pc_2/system_auto_pc_2_stub.vhdl
+-- Command     : write_vhdl -force -mode synth_stub -rename_top system_auto_pc_2 -prefix
+--               system_auto_pc_2_ system_auto_pc_2_stub.vhdl
 -- Design      : system_auto_pc_2
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7z020clg400-1

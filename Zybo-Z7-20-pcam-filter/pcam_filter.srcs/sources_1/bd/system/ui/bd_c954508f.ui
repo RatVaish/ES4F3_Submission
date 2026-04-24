@@ -1,105 +1,110 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.845305",
-   "Default View_TopLeft":"2482,-34",
+   "Default View_ScaleFactor":"0.0465545",
+   "Default View_TopLeft":"-236,-5499",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.7.1 2023-07-26 3bc4126617 VDI=43 GEI=38 GUI=JA:21.0
 #  -string -flagsOSRD
-preplace port DDR -pg 1 -lvl 12 -x 3980 -y 810 -defaultsOSRD
-preplace port FIXED_IO -pg 1 -lvl 12 -x 3980 -y 840 -defaultsOSRD
-preplace port cam_gpio -pg 1 -lvl 12 -x 3980 -y 780 -defaultsOSRD
-preplace port cam_iic -pg 1 -lvl 12 -x 3980 -y 870 -defaultsOSRD
-preplace port dphy_hs_clock -pg 1 -lvl 0 -x -40 -y 990 -defaultsOSRD
-preplace port hdmi_tx -pg 1 -lvl 12 -x 3980 -y 180 -defaultsOSRD
-preplace port port-id_dphy_clk_lp_n -pg 1 -lvl 0 -x -40 -y 1050 -defaultsOSRD
-preplace port port-id_dphy_clk_lp_p -pg 1 -lvl 0 -x -40 -y 1020 -defaultsOSRD
-preplace portBus dphy_data_hs_n -pg 1 -lvl 0 -x -40 -y 1110 -defaultsOSRD
-preplace portBus dphy_data_hs_p -pg 1 -lvl 0 -x -40 -y 1080 -defaultsOSRD
-preplace portBus dphy_data_lp_n -pg 1 -lvl 0 -x -40 -y 1170 -defaultsOSRD
-preplace portBus dphy_data_lp_p -pg 1 -lvl 0 -x -40 -y 1140 -defaultsOSRD
-preplace portBus btn -pg 1 -lvl 0 -x -40 -y 50 -defaultsOSRD
-preplace inst AXI_BayerToRGB_1 -pg 1 -lvl 6 -x 1960 -y 900 -defaultsOSRD
-preplace inst AXI_GammaCorrection_0 -pg 1 -lvl 7 -x 2290 -y 800 -defaultsOSRD
-preplace inst DVIClocking_0 -pg 1 -lvl 2 -x 420 -y 270 -defaultsOSRD
-preplace inst MIPI_CSI_2_RX_0 -pg 1 -lvl 5 -x 1620 -y 880 -defaultsOSRD
-preplace inst MIPI_D_PHY_RX_0 -pg 1 -lvl 4 -x 1260 -y 1090 -defaultsOSRD
-preplace inst processing_system7_0 -pg 1 -lvl 10 -x 3460 -y 880 -defaultsOSRD
-preplace inst rgb2dvi_0 -pg 1 -lvl 11 -x 3830 -y 180 -defaultsOSRD
-preplace inst rst_clk_wiz_0_50M -pg 1 -lvl 2 -x 420 -y 860 -defaultsOSRD
-preplace inst rst_vid_clk_dyn -pg 1 -lvl 3 -x 820 -y 250 -defaultsOSRD
-preplace inst xlconcat_0 -pg 1 -lvl 9 -x 3040 -y 670 -defaultsOSRD
-preplace inst axi_mem_intercon -pg 1 -lvl 9 -x 3040 -y 1120 -defaultsOSRD
-preplace inst axi_mem_intercon_1 -pg 1 -lvl 9 -x 3040 -y 870 -defaultsOSRD
-preplace inst axi_vdma_0 -pg 1 -lvl 8 -x 2620 -y 850 -defaultsOSRD
-preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 110 -y 870 -defaultsOSRD
-preplace inst ps7_0_axi_periph -pg 1 -lvl 3 -x 820 -y 720 -defaultsOSRD
-preplace inst v_axi4s_vid_out_0 -pg 1 -lvl 9 -x 3040 -y 280 -defaultsOSRD
-preplace inst video_dynclk -pg 1 -lvl 4 -x 1260 -y 490 -defaultsOSRD
-preplace inst vtg -pg 1 -lvl 4 -x 1260 -y 240 -defaultsOSRD
-preplace inst video_filter_system_0 -pg 1 -lvl 10 -x 3460 -y 120 -defaultsOSRD
-preplace netloc DVIClocking_0_SerialClk 1 2 9 610 50 NJ 50 NJ 50 NJ 50 NJ 50 NJ 50 NJ 50 3230J 250 NJ
-preplace netloc DVIClocking_0_aLockedOut 1 2 1 N 290
-preplace netloc MIPI_D_PHY_RX_0_RxByteClkHS 1 4 1 1480 870n
-preplace netloc PixelClk_Generator_clk_out1 1 2 9 640 150 1020 80 NJ 80 NJ 80 NJ 80 NJ 80 2840 70 3250 240 3700J
-preplace netloc axi_vdma_0_mm2s_introut 1 8 1 2800 670n
-preplace netloc axi_vdma_0_s2mm_introut 1 8 1 2860 690n
-preplace netloc clk_wiz_0_locked 1 1 1 N 900
-preplace netloc clk_wiz_1_locked 1 1 4 240 480 NJ 480 1070J 590 1410
-preplace netloc clk_wiz_1_pxl_clk_5x 1 1 4 230 400 NJ 400 NJ 400 1410
-preplace netloc dphy_clk_lp_n_1 1 0 4 -20J 1030 NJ 1030 NJ 1030 NJ
-preplace netloc dphy_clk_lp_p_1 1 0 4 -20J 1010 NJ 1010 NJ 1010 NJ
-preplace netloc dphy_data_hs_n_1 1 0 4 0J 1070 NJ 1070 NJ 1070 NJ
-preplace netloc dphy_data_hs_p_1 1 0 4 -10J 1050 NJ 1050 NJ 1050 NJ
-preplace netloc dphy_data_lp_n_1 1 0 4 20J 1110 NJ 1110 NJ 1110 NJ
-preplace netloc dphy_data_lp_p_1 1 0 4 10J 1090 NJ 1090 NJ 1090 NJ
-preplace netloc mm_clk_150 1 1 9 210J 750 620J 950 1110J 910 1440 750 1790 790 2140 910 2430 710 2880 990 3250
-preplace netloc processing_system7_0_FCLK_CLK0 1 0 11 -20 960 NJ 960 NJ 960 1100 660 NJ 660 NJ 660 NJ 660 NJ 660 2840J 1000 3190J 1020 3670
-preplace netloc processing_system7_0_FCLK_RESET0_N 1 1 10 250 390 650 390 NJ 390 NJ 390 NJ 390 NJ 390 NJ 390 2860J 480 NJ 480 3680
-preplace netloc ref_clk_200 1 1 3 220 760 610J 1130 NJ
-preplace netloc rst_clk_wiz_0_50M_interconnect_aresetn 1 2 7 600 940 1090J 680 NJ 680 NJ 680 NJ 680 NJ 680 2810
-preplace netloc rst_clk_wiz_0_50M_peripheral_aresetn 1 2 8 630 970 1060 780 1470 760 1780 810 2130 920 2450 720 2850 80 N
-preplace netloc rst_clk_wiz_0_50M_peripheral_reset 1 2 2 590 1150 NJ
-preplace netloc rst_vid_clk_dyn_peripheral_aresetn 1 3 1 N 290
-preplace netloc rst_vid_clk_dyn_peripheral_reset 1 3 6 990 90 NJ 90 NJ 90 NJ 90 NJ 90 2890J
-preplace netloc s_axil_clk_50 1 1 9 200 740 640 490 1080 760 1450 740 NJ 740 2160 690 2420 700 2820J 750 3190
-preplace netloc v_axi4s_vid_out_0_locked 1 9 2 NJ 320 3670
-preplace netloc v_axi4s_vid_out_0_vtg_ce 1 3 7 1110 40 NJ 40 NJ 40 NJ 40 NJ 40 NJ 40 3190
-preplace netloc v_tc_0_irq 1 4 5 NJ 240 NJ 240 NJ 240 NJ 240 2870
-preplace netloc xlconcat_0_dout 1 9 1 3210 670n
-preplace netloc v_axi4s_vid_out_0_vid_data 1 9 1 3200 100n
-preplace netloc v_axi4s_vid_out_0_vid_hsync 1 9 1 3210 120n
-preplace netloc v_axi4s_vid_out_0_vid_vsync 1 9 1 3220 140n
-preplace netloc v_axi4s_vid_out_0_vid_active_video 1 9 1 N 160
-preplace netloc video_filter_system_0_o_vid_data 1 10 1 3700 90n
-preplace netloc video_filter_system_0_o_vid_hsync 1 10 1 3690 110n
-preplace netloc video_filter_system_0_o_vid_vsync 1 10 1 3680 130n
-preplace netloc video_filter_system_0_o_vid_VDE 1 10 1 3670 150n
-preplace netloc btn_0_1 1 0 10 NJ 50 NJ 50 590J 60 NJ 60 NJ 60 NJ 60 NJ 60 NJ 60 NJ 60 3240J
-preplace netloc AXI_BayerToRGB_1_AXI_Stream_Master 1 6 1 2150 750n
-preplace netloc AXI_GammaCorrection_0_m_axis_video 1 7 1 N 800
-preplace netloc MIPI_CSI_2_RX_0_m_axis_video 1 5 1 N 880
-preplace netloc MIPI_D_PHY_RX_0_D_PHY_PPI 1 4 1 1460 850n
-preplace netloc axi_mem_intercon_1_M00_AXI 1 9 1 N 870
-preplace netloc axi_mem_intercon_M00_AXI 1 9 1 3230 850n
-preplace netloc axi_vdma_0_M_AXIS_MM2S 1 8 1 2830 200n
-preplace netloc axi_vdma_0_M_AXI_MM2S 1 8 1 2790 790n
-preplace netloc axi_vdma_0_M_AXI_S2MM 1 8 1 N 810
-preplace netloc dphy_hs_clock_1 1 0 4 NJ 990 NJ 990 NJ 990 NJ
-preplace netloc processing_system7_0_DDR 1 10 2 3700J 810 NJ
-preplace netloc processing_system7_0_FIXED_IO 1 10 2 NJ 840 NJ
-preplace netloc processing_system7_0_GPIO_0 1 10 2 3700J 780 NJ
-preplace netloc processing_system7_0_IIC_0 1 10 2 NJ 860 3960J
-preplace netloc processing_system7_0_M_AXI_GP0 1 2 9 650 500 1050J 580 NJ 580 NJ 580 NJ 580 NJ 580 NJ 580 NJ 580 3670
-preplace netloc ps7_0_axi_periph_M00_AXI 1 3 5 NJ 670 NJ 670 NJ 670 NJ 670 2440
-preplace netloc ps7_0_axi_periph_M01_AXI 1 3 1 1040 460n
-preplace netloc ps7_0_axi_periph_M02_AXI 1 3 1 1030 150n
-preplace netloc ps7_0_axi_periph_M03_AXI 1 3 1 1070 730n
-preplace netloc ps7_0_axi_periph_M04_AXI 1 3 2 NJ 750 1410
-preplace netloc ps7_0_axi_periph_M05_AXI 1 3 4 NJ 770 NJ 770 NJ 770 N
-preplace netloc rgb2dvi_0_TMDS 1 11 1 NJ 180
-preplace netloc v_tc_0_vtiming_out 1 4 5 N 220 NJ 220 NJ 220 NJ 220 NJ
-levelinfo -pg 1 -40 110 420 820 1260 1620 1960 2290 2620 3040 3460 3830 3980
-pagesize -pg 1 -db -bbox -sgen -220 0 4090 1270
+preplace port DDR -pg 1 -lvl 12 -x 4000 -y 480 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 12 -x 4000 -y 510 -defaultsOSRD
+preplace port cam_gpio -pg 1 -lvl 12 -x 4000 -y 450 -defaultsOSRD
+preplace port cam_iic -pg 1 -lvl 12 -x 4000 -y 540 -defaultsOSRD
+preplace port dphy_hs_clock -pg 1 -lvl 0 -x -50 -y 1050 -defaultsOSRD
+preplace port hdmi_tx -pg 1 -lvl 12 -x 4000 -y 160 -defaultsOSRD
+preplace port port-id_dphy_clk_lp_n -pg 1 -lvl 0 -x -50 -y 1110 -defaultsOSRD
+preplace port port-id_dphy_clk_lp_p -pg 1 -lvl 0 -x -50 -y 1080 -defaultsOSRD
+preplace portBus dphy_data_hs_n -pg 1 -lvl 0 -x -50 -y 1170 -defaultsOSRD
+preplace portBus dphy_data_hs_p -pg 1 -lvl 0 -x -50 -y 1140 -defaultsOSRD
+preplace portBus dphy_data_lp_n -pg 1 -lvl 0 -x -50 -y 1230 -defaultsOSRD
+preplace portBus dphy_data_lp_p -pg 1 -lvl 0 -x -50 -y 1200 -defaultsOSRD
+preplace portBus btn -pg 1 -lvl 0 -x -50 -y 340 -defaultsOSRD
+preplace portBus led_0 -pg 1 -lvl 12 -x 4000 -y 290 -defaultsOSRD
+preplace inst AXI_BayerToRGB_1 -pg 1 -lvl 6 -x 1950 -y 800 -defaultsOSRD
+preplace inst AXI_GammaCorrection_0 -pg 1 -lvl 7 -x 2300 -y 860 -defaultsOSRD
+preplace inst DVIClocking_0 -pg 1 -lvl 2 -x 420 -y 220 -defaultsOSRD
+preplace inst MIPI_CSI_2_RX_0 -pg 1 -lvl 5 -x 1610 -y 930 -defaultsOSRD
+preplace inst MIPI_D_PHY_RX_0 -pg 1 -lvl 4 -x 1250 -y 1150 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 10 -x 3460 -y 550 -defaultsOSRD
+preplace inst rgb2dvi_0 -pg 1 -lvl 11 -x 3850 -y 160 -defaultsOSRD
+preplace inst rst_clk_wiz_0_50M -pg 1 -lvl 2 -x 420 -y 940 -defaultsOSRD
+preplace inst rst_vid_clk_dyn -pg 1 -lvl 3 -x 810 -y 240 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 9 -x 3050 -y 640 -defaultsOSRD
+preplace inst axi_mem_intercon -pg 1 -lvl 9 -x 3050 -y 840 -defaultsOSRD
+preplace inst axi_mem_intercon_1 -pg 1 -lvl 9 -x 3050 -y 1110 -defaultsOSRD
+preplace inst axi_vdma_0 -pg 1 -lvl 8 -x 2630 -y 790 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 1 -x 110 -y 930 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 3 -x 810 -y 770 -defaultsOSRD
+preplace inst v_axi4s_vid_out_0 -pg 1 -lvl 9 -x 3050 -y 200 -defaultsOSRD
+preplace inst video_dynclk -pg 1 -lvl 4 -x 1250 -y 450 -defaultsOSRD
+preplace inst vtg -pg 1 -lvl 4 -x 1250 -y 160 -defaultsOSRD
+preplace inst video_filter_system_0 -pg 1 -lvl 10 -x 3460 -y 150 -defaultsOSRD
+preplace netloc DVIClocking_0_SerialClk 1 2 9 600J 340 1000J 330 NJ 330 NJ 330 NJ 330 NJ 330 2870J 390 NJ 390 3720
+preplace netloc DVIClocking_0_aLockedOut 1 2 1 630 240n
+preplace netloc MIPI_D_PHY_RX_0_RxByteClkHS 1 4 1 1470 920n
+preplace netloc PixelClk_Generator_clk_out1 1 2 9 630 140 1090 310 NJ 310 NJ 310 NJ 310 NJ 310 2800 20 3250 30 3720
+preplace netloc axi_vdma_0_mm2s_introut 1 8 1 2860 640n
+preplace netloc axi_vdma_0_s2mm_introut 1 8 1 2890 660n
+preplace netloc btn_0_1 1 0 10 NJ 340 NJ 340 590J 350 1010J 340 NJ 340 NJ 340 NJ 340 NJ 340 2890J 370 3240J
+preplace netloc clk_wiz_0_locked 1 1 1 210 960n
+preplace netloc clk_wiz_1_locked 1 1 4 220 530 NJ 530 1050J 540 1400
+preplace netloc clk_wiz_1_pxl_clk_5x 1 1 4 210 540 NJ 540 1040J 550 1440
+preplace netloc dphy_clk_lp_n_1 1 0 4 -30J 1090 NJ 1090 NJ 1090 NJ
+preplace netloc dphy_clk_lp_p_1 1 0 4 -30J 1070 NJ 1070 NJ 1070 NJ
+preplace netloc dphy_data_hs_n_1 1 0 4 -10J 1130 NJ 1130 NJ 1130 NJ
+preplace netloc dphy_data_hs_p_1 1 0 4 -20J 1110 NJ 1110 NJ 1110 NJ
+preplace netloc dphy_data_lp_n_1 1 0 4 10J 1170 NJ 1170 NJ 1170 NJ
+preplace netloc dphy_data_lp_p_1 1 0 4 0J 1150 NJ 1150 NJ 1150 NJ
+preplace netloc mm_clk_150 1 1 9 200J 830 610J 990 1100J 970 1430 800 1770 710 2140 750 2440 920 2880 560 3210
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 11 -20 480 NJ 480 NJ 480 1090 350 NJ 350 NJ 350 NJ 350 NJ 350 2830J 400 NJ 400 3670
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 1 10 250 300 620 0 NJ 0 NJ 0 NJ 0 NJ 0 NJ 0 NJ 0 NJ 0 3690
+preplace netloc ref_clk_200 1 1 3 240J 840 600J 1180 980
+preplace netloc rst_clk_wiz_0_50M_interconnect_aresetn 1 2 7 620 1330 NJ 1330 NJ 1330 NJ 1330 NJ 1330 NJ 1330 2900
+preplace netloc rst_clk_wiz_0_50M_peripheral_aresetn 1 2 8 640 1000 1070 820 1440 820 1760 700 2130 970 2460 930 2840 30 3230J
+preplace netloc rst_clk_wiz_0_50M_peripheral_reset 1 2 2 590 1210 NJ
+preplace netloc rst_vid_clk_dyn_peripheral_aresetn 1 3 1 980 210n
+preplace netloc rst_vid_clk_dyn_peripheral_reset 1 3 6 1080J 320 NJ 320 NJ 320 NJ 320 NJ 320 2830
+preplace netloc s_axil_clk_50 1 1 9 230 820 630 550 1030 690 1460 690 NJ 690 2160 690 2460 550 NJ 550 3220
+preplace netloc v_axi4s_vid_out_0_locked 1 9 2 3220J 270 3710
+preplace netloc v_axi4s_vid_out_0_vid_active_video 1 9 1 3220 110n
+preplace netloc v_axi4s_vid_out_0_vid_data 1 9 1 N 130
+preplace netloc v_axi4s_vid_out_0_vid_hsync 1 9 1 N 150
+preplace netloc v_axi4s_vid_out_0_vid_vsync 1 9 1 N 170
+preplace netloc v_axi4s_vid_out_0_vtg_ce 1 3 7 1100 360 NJ 360 NJ 360 NJ 360 NJ 360 2850J 380 3200
+preplace netloc v_tc_0_irq 1 4 5 NJ 160 NJ 160 NJ 160 NJ 160 2860
+preplace netloc video_filter_system_0_led 1 10 2 3700J 290 NJ
+preplace netloc video_filter_system_0_o_vid_VDE 1 10 1 N 170
+preplace netloc video_filter_system_0_o_vid_data 1 10 1 N 110
+preplace netloc video_filter_system_0_o_vid_hsync 1 10 1 N 130
+preplace netloc video_filter_system_0_o_vid_vsync 1 10 1 N 150
+preplace netloc xlconcat_0_dout 1 9 1 3240 620n
+preplace netloc AXI_BayerToRGB_1_AXI_Stream_Master 1 6 1 2150 800n
+preplace netloc AXI_GammaCorrection_0_m_axis_video 1 7 1 2450 740n
+preplace netloc MIPI_CSI_2_RX_0_m_axis_video 1 5 1 1780 780n
+preplace netloc MIPI_D_PHY_RX_0_D_PHY_PPI 1 4 1 1450 900n
+preplace netloc axi_mem_intercon_1_M00_AXI 1 9 1 3250 540n
+preplace netloc axi_mem_intercon_M00_AXI 1 9 1 3230 520n
+preplace netloc axi_vdma_0_M_AXIS_MM2S 1 8 1 2820 120n
+preplace netloc axi_vdma_0_M_AXI_MM2S 1 8 1 2810 730n
+preplace netloc axi_vdma_0_M_AXI_S2MM 1 8 1 2800 750n
+preplace netloc dphy_hs_clock_1 1 0 4 NJ 1050 NJ 1050 NJ 1050 NJ
+preplace netloc processing_system7_0_DDR 1 10 2 3720J 480 NJ
+preplace netloc processing_system7_0_FIXED_IO 1 10 2 NJ 510 NJ
+preplace netloc processing_system7_0_GPIO_0 1 10 2 3720J 450 NJ
+preplace netloc processing_system7_0_IIC_0 1 10 2 NJ 530 3980J
+preplace netloc processing_system7_0_M_AXI_GP0 1 2 9 640 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 NJ 10 3680
+preplace netloc ps7_0_axi_periph_M00_AXI 1 3 5 N 720 NJ 720 NJ 720 NJ 720 NJ
+preplace netloc ps7_0_axi_periph_M01_AXI 1 3 1 1060 420n
+preplace netloc ps7_0_axi_periph_M02_AXI 1 3 1 990 70n
+preplace netloc ps7_0_axi_periph_M03_AXI 1 3 1 990 780n
+preplace netloc ps7_0_axi_periph_M04_AXI 1 3 2 NJ 800 1400
+preplace netloc ps7_0_axi_periph_M05_AXI 1 3 4 980J 680 NJ 680 NJ 680 2170
+preplace netloc rgb2dvi_0_TMDS 1 11 1 NJ 160
+preplace netloc v_tc_0_vtiming_out 1 4 5 N 140 NJ 140 NJ 140 NJ 140 NJ
+levelinfo -pg 1 -50 110 420 810 1250 1610 1950 2300 2630 3050 3460 3850 4000
+pagesize -pg 1 -db -bbox -sgen -240 -10 4110 1340
 "
 }
-0
+{
+   "da_axi4_cnt":"2",
+   "da_board_cnt":"1"
+}

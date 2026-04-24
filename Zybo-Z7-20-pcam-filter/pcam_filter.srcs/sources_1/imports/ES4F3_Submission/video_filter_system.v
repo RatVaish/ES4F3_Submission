@@ -40,7 +40,8 @@ module video_filter_system #(
     output wire                     o_vid_VDE,
     
     // Control
-    input  wire [3:0]               btn
+    input  wire [3:0]               btn,
+    output wire [1:0]               led
 );
 
 // ============================================================================
@@ -207,5 +208,6 @@ assign o_vid_data  = o_vid_data_reg;
 assign o_vid_hsync = o_vid_hsync_reg;
 assign o_vid_vsync = o_vid_vsync_reg;
 assign o_vid_VDE   = o_vid_vde_reg;
+assign led = filter_mode;
 
 endmodule

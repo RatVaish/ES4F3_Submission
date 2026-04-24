@@ -2,7 +2,7 @@
 --Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------
 --Tool Version: Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
---Date        : Wed Apr 22 04:20:13 2026
+--Date        : Fri Apr 24 06:30:23 2026
 --Host        : LAPTOP-AMKTF75G running 64-bit major release  (build 9200)
 --Command     : generate_target system_wrapper.bd
 --Design      : system_wrapper
@@ -50,7 +50,8 @@ entity system_wrapper is
     hdmi_tx_clk_n : out STD_LOGIC;
     hdmi_tx_clk_p : out STD_LOGIC;
     hdmi_tx_data_n : out STD_LOGIC_VECTOR ( 2 downto 0 );
-    hdmi_tx_data_p : out STD_LOGIC_VECTOR ( 2 downto 0 )
+    hdmi_tx_data_p : out STD_LOGIC_VECTOR ( 2 downto 0 );
+    led_0 : out STD_LOGIC_VECTOR ( 1 downto 0 )
   );
 end system_wrapper;
 
@@ -99,7 +100,8 @@ architecture STRUCTURE of system_wrapper is
     dphy_data_hs_p : in STD_LOGIC_VECTOR ( 1 downto 0 );
     dphy_data_lp_n : in STD_LOGIC_VECTOR ( 1 downto 0 );
     dphy_data_lp_p : in STD_LOGIC_VECTOR ( 1 downto 0 );
-    btn : in STD_LOGIC_VECTOR ( 3 downto 0 )
+    btn : in STD_LOGIC_VECTOR ( 3 downto 0 );
+    led_0 : out STD_LOGIC_VECTOR ( 1 downto 0 )
   );
   end component system;
   component IOBUF is
@@ -186,6 +188,7 @@ system_i: component system
       hdmi_tx_clk_n => hdmi_tx_clk_n,
       hdmi_tx_clk_p => hdmi_tx_clk_p,
       hdmi_tx_data_n(2 downto 0) => hdmi_tx_data_n(2 downto 0),
-      hdmi_tx_data_p(2 downto 0) => hdmi_tx_data_p(2 downto 0)
+      hdmi_tx_data_p(2 downto 0) => hdmi_tx_data_p(2 downto 0),
+      led_0(1 downto 0) => led_0(1 downto 0)
     );
 end STRUCTURE;

@@ -65,7 +65,8 @@ ENTITY system_video_filter_system_0_0 IS
     o_vid_hsync : OUT STD_LOGIC;
     o_vid_vsync : OUT STD_LOGIC;
     o_vid_VDE : OUT STD_LOGIC;
-    btn : IN STD_LOGIC_VECTOR(3 DOWNTO 0)
+    btn : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
+    led : OUT STD_LOGIC_VECTOR(1 DOWNTO 0)
   );
 END system_video_filter_system_0_0;
 
@@ -90,7 +91,8 @@ ARCHITECTURE system_video_filter_system_0_0_arch OF system_video_filter_system_0
       o_vid_hsync : OUT STD_LOGIC;
       o_vid_vsync : OUT STD_LOGIC;
       o_vid_VDE : OUT STD_LOGIC;
-      btn : IN STD_LOGIC_VECTOR(3 DOWNTO 0)
+      btn : IN STD_LOGIC_VECTOR(3 DOWNTO 0);
+      led : OUT STD_LOGIC_VECTOR(1 DOWNTO 0)
     );
   END COMPONENT video_filter_system;
   ATTRIBUTE X_INTERFACE_INFO : STRING;
@@ -118,6 +120,7 @@ BEGIN
       o_vid_hsync => o_vid_hsync,
       o_vid_vsync => o_vid_vsync,
       o_vid_VDE => o_vid_VDE,
-      btn => btn
+      btn => btn,
+      led => led
     );
 END system_video_filter_system_0_0_arch;

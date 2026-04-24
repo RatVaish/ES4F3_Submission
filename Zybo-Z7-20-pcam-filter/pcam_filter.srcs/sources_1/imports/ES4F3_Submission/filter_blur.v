@@ -10,7 +10,6 @@
 //
 // Implementation: Sum all 9 pixels, divide by 9 (approximated as >>3)
 //////////////////////////////////////////////////////////////////////////////////
-
 module filter_blur #(
     parameter DATA_WIDTH = 24
 )
@@ -34,15 +33,15 @@ wire [7:0] r00, r01, r02, r10, r11, r12, r20, r21, r22;
 wire [7:0] g00, g01, g02, g10, g11, g12, g20, g21, g22;
 wire [7:0] b00, b01, b02, b10, b11, b12, b20, b21, b22;
 
-assign {r00, b00, g00} = i_p00;
-assign {r01, b01, g01} = i_p01;
-assign {r02, b02, g02} = i_p02;
-assign {r10, b10, g10} = i_p10;
-assign {r11, b11, g11} = i_p11;
-assign {r12, b12, g12} = i_p12;
-assign {r20, b20, g20} = i_p20;
-assign {r21, b21, g21} = i_p21;
-assign {r22, b22, g22} = i_p22;
+assign {r00, g00, b00} = i_p00;
+assign {r01, g01, b01} = i_p01;
+assign {r02, g02, b02} = i_p02;
+assign {r10, g10, b10} = i_p10;
+assign {r11, g11, b11} = i_p11;
+assign {r12, g12, b12} = i_p12;
+assign {r20, g20, b20} = i_p20;
+assign {r21, g21, b21} = i_p21;
+assign {r22, g22, b22} = i_p22;
 
 // ============================================================================
 // Sum all 9 pixels per channel
@@ -81,7 +80,7 @@ always @(posedge clk) begin
         o_pixel <= 0;
     end else begin
         // Use better approximation
-        o_pixel <= {blur_r, blur_b, blur_g};
+        o_pixel <= {blur_r, blur_g, blur_b};
     end
 end
 
